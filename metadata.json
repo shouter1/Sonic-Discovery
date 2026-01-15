@@ -1,0 +1,5 @@
+{
+  "name": "Sonic Discovery",
+  "description": "An AI-powered music recommendation engine that finds similar songs across three distinct categories: Same Artist, Different Artists, and Genre-Bending Wildcards.",
+  "requestFramePermissions": []
+}
